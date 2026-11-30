@@ -1,6 +1,6 @@
 # Hi, I'm Saikumar Nallagatla 👋
 
-## AWS DevOps Engineer | Cloud Infrastructure | Automation | CI/CD
+## DevOps Engineer | Cloud Infrastructure | Automation | CI/CD
 
 DevOps Engineer with 4+ years of experience building, automating, and supporting cloud infrastructure, CI/CD pipelines, containerized applications, and Kubernetes platforms.
 
